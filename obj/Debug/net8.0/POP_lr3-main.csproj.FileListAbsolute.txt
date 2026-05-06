@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\POP_lr3-main\bin\Debug\net8.0\POP_lr3-main.exe
+C:\Users\User\Desktop\POP_lr3-main\bin\Debug\net8.0\POP_lr3-main.deps.json
+C:\Users\User\Desktop\POP_lr3-main\bin\Debug\net8.0\POP_lr3-main.runtimeconfig.json
+C:\Users\User\Desktop\POP_lr3-main\bin\Debug\net8.0\POP_lr3-main.dll
+C:\Users\User\Desktop\POP_lr3-main\bin\Debug\net8.0\POP_lr3-main.pdb
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\POP_lr3-main.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\POP_lr3-main.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\POP_lr3-main.AssemblyInfo.cs
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\POP_lr3-main.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\POP_lr3-main.sourcelink.json
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\POP_lr3-main.dll
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\refint\POP_lr3-main.dll
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\POP_lr3-main.pdb
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\POP_lr3-main.genruntimeconfig.cache
+C:\Users\User\Desktop\POP_lr3-main\obj\Debug\net8.0\ref\POP_lr3-main.dll
